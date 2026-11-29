@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-12T16:16:43.182Z",
+  "publishedAt": "2026-11-29T08:22:40.026Z",
   "prelaunch": false,
   "isDemo": false,
   "meta": {
@@ -9,21 +9,21 @@
     "allocationPercent": 50
   },
   "totals": {
-    "commissionCents": 20200,
-    "allocationCents": 10100,
+    "commissionCents": 113700,
+    "allocationCents": 56850,
     "donationCents": 0,
-    "balanceCents": 10100,
+    "balanceCents": 56850,
     "thresholdCents": 100000,
-    "progress": 0.101,
+    "progress": 0.5685,
     "donationDue": false
   },
   "monthly": [
     {
       "month": "2026-11",
-      "commissionCents": 20200,
-      "allocationCents": 10100,
+      "commissionCents": 113700,
+      "allocationCents": 56850,
       "donationCents": 0,
-      "closingBalanceCents": 10100
+      "closingBalanceCents": 56850
     }
   ],
   "donations": []
